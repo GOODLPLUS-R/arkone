@@ -135,8 +135,15 @@ footer dl.fr a{color:#fff;text-decoration:none;font-weight:700}
 .card b{font-size:17px;line-height:1.5;margin-bottom:14px}
 .card b small{display:block;font-weight:400;font-size:13px;color:var(--mu)}
 .card span{margin-top:auto;font-weight:700;font-size:15px;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--brass)}
-.ev{margin-top:20px;background:var(--fog);border:1px solid var(--ln);padding:20px 22px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px 32px}
-.ev div b{display:block;font-size:16.5px}.ev div{font-size:14.5px;color:var(--mu)}.ev div b{color:var(--ink)}
+.cpn{background:#e2b565;color:#1c3a32}
+.cpn .w{max-width:1160px;margin:0 auto;padding:34px 32px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:36px;align-items:center}
+.cpn h2{font:700 clamp(26px,3.4vw,38px)/1.25 'Noto Serif KR',serif;letter-spacing:-.02em;margin:0 0 6px}
+.cpn p{margin:0;font-size:16.5px;font-weight:500}.cpn p+p{font-size:13.5px;font-weight:400;margin-top:4px}
+.tk{width:214px;height:124px;background:#1c3a32;color:#fff;border-radius:8px;display:flex;align-items:center;gap:14px;padding:0 20px;transform:rotate(-4deg);-webkit-mask:radial-gradient(circle 11px at 0 50%,#0000 98%,#000) 0 0/51% 100% no-repeat,radial-gradient(circle 11px at 100% 50%,#0000 98%,#000) 100% 0/51% 100% no-repeat;mask:radial-gradient(circle 11px at 0 50%,#0000 98%,#000) 0 0/51% 100% no-repeat,radial-gradient(circle 11px at 100% 50%,#0000 98%,#000) 100% 0/51% 100% no-repeat}
+.tk svg{flex:none}.tk b{font-size:21px;line-height:1.3}
+.cpn .cb{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;background:#1c3a32;color:#fff;font-weight:700;font-size:17px;border-radius:3px;text-decoration:none;white-space:nowrap}
+.cpn :focus-visible{outline-color:#1c3a32}
+.gift{background:#e2b565;color:#1c3a32;font-weight:700;padding:14px 18px;border-radius:3px;margin:0 0 20px}
 [hidden]{display:none!important}
 .tool{border:1px solid var(--ln);background:var(--sf);padding:24px;margin:0 0 28px}
 .tool .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:20px}
@@ -154,13 +161,13 @@ footer dl.fr a{color:#fff;text-decoration:none;font-weight:700}
 .steps li:first-child{border-left:0}
 .steps b{display:block;color:var(--ink);font-size:17px}.steps b::before{content:counter(s) ". ";color:var(--brass)}
 .bar{display:none}
-@media(max-width:900px){.now{padding:48px 18px 0}.cards{grid-template-columns:1fr}.tool{padding:18px 16px}.tool .out{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:1fr}.steps li{border-left:0;border-top:1px solid var(--ln)}.steps li:first-child{border-top:0}
+@media(max-width:900px){.now{padding:48px 18px 0}.cards{grid-template-columns:1fr}.tool{padding:18px 16px}.cpn .w{grid-template-columns:auto minmax(0,1fr);gap:20px;padding:26px 18px}.cpn .cb{grid-column:1/-1}.tool .out{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:1fr}.steps li{border-left:0;border-top:1px solid var(--ln)}.steps li:first-child{border-top:0}
 .card{display:grid;grid-template-columns:minmax(0,1fr)}
 .bar{position:fixed;inset:auto 0 0;z-index:14;display:grid;grid-template-columns:1fr 1fr;padding-bottom:env(safe-area-inset-bottom,0px);background:#1c3a32}
 .bar a{display:flex;align-items:center;justify-content:center;min-height:56px;font-weight:700;text-decoration:none;color:#fff}
 .bar a+a{background:#e2b565;color:#1c3a32}
 footer{padding-bottom:calc(104px + env(safe-area-inset-bottom,0px))}}
-@media(max-width:520px){.tool .in{grid-template-columns:1fr 1fr}.tool .in label:first-child{grid-column:1/-1}.tool .price{font-size:29px}}
+@media(max-width:520px){.facts b{font-size:23px}.facts div{padding:18px 14px 18px 18px}.tk{width:104px;height:112px;padding:0 10px;flex-direction:column;justify-content:center;gap:4px;text-align:center}.tk b{font-size:16px}.tk svg{width:36px;height:36px}.cpn .w{gap:18px 16px}.cpn p{font-size:15px}.tool .in{grid-template-columns:1fr 1fr}.tool .in label:first-child{grid-column:1/-1}.tool .price{font-size:29px}}
 </style></head><body>
 <header><a class="logo" href="#top"><i></i>청라 아크원 푸르지오</a>
 <nav><a href="#now">분양현황</a><a href="#apt">아파트</a><a href="#type">오피스텔</a><a href="#cmp">비교</a><a href="#shop">상가</a><a href="#site">단지</a><a href="#loc">입지</a><a href="#comm">커뮤니티</a><a class="c" href="#reg">방문예약</a></nav></header>
@@ -176,6 +183,11 @@ footer{padding-bottom:calc(104px + env(safe-area-inset-bottom,0px))}}
 <div><dl><dt>시행</dt><dd>(주)청라스마트시티</dd><dt>시공</dt><dd>(주)대우건설</dd></dl>
 <small>CG는 이해를 돕기 위한 것으로 실제와 다를 수 있음</small></div></div></div>
 
+<section class="cpn" id="coupon" aria-labelledby="cpn-t"><div class="w">
+<div class="tk" aria-hidden="true"><svg width="56" height="56" viewBox="0 0 48 48"><path d="M11 15h26l-3 28H14z" fill="#fff"/><path d="M12.4 24h23.2l-1.1 10H13.5z" fill="#e2b565"/><rect x="8" y="9" width="32" height="6" rx="2" fill="#e2b565"/><rect x="13" y="4" width="22" height="5" rx="2" fill="#fff"/></svg><b>커피<br>쿠폰</b></div>
+<div><h2 id="cpn-t">방문예약하면 스타벅스 커피 쿠폰 증정</h2><p>예약 후 모델하우스를 방문하신 고객께 드립니다.</p><p>쿠폰 지급 조건은 1666-4250에서 확인해 주세요.</p></div>
+<a class="cb" href="#reg">예약하고 쿠폰 받기</a></div></section>
+
 <div class="facts"><div><b>1,855세대·실</b><span>아파트 868세대 · 오피스텔 987실</span></div><div><b>84~136㎡</b><span>아파트 6개 타입, 오피스텔 8개 타입</span></div><div><b>최고 49층</b><span>6개 동, 아파트는 최고 44층</span></div><div><b>2031년 8월</b><span>입주 예정, 공정에 따라 변경될 수 있음</span></div></div>
 
 <section class="now" id="now"><h2>지금 선착순으로 계약합니다</h2><p>2026년 12월 27일 기준. 계약 가능한 동·호실과 점포는 방문 상담 때 안내합니다.</p>
@@ -184,11 +196,7 @@ footer{padding-bottom:calc(104px + env(safe-area-inset-bottom,0px))}}
 <a class="card" href="#type"><img src="assets/card-officetel.jpg" alt="청라 아크원 푸르지오 오피스텔 투시도(CG)" loading="lazy"><div><h3>오피스텔</h3><p>전용 105·121·136㎡, 8개 타입 총 987실</p><b>7억 7,140만~14억 500만원<small>VAT 포함 · 중도금 무이자 융자알선 예정</small></b><span>층별 금액·평면 보기</span></div></a>
 <a class="card" href="#shop"><img src="assets/card-retail.jpg" alt="청라 아크원 푸르지오 상가 투시도(CG)" loading="lazy"><div><h3>상가</h3><p>아크원 43개, 피크원 53개 점포</p><b>총 96개 점포<small>점포별 금액은 상담 때 안내</small></b><span>상가 안내 보기</span></div></a>
 </div>
-<div class="ev" id="ev">
-<div data-until="2026-12-27T17:00:00+09:00"><b>12월 27일(일) 경품 대축제</b>14시·16시 추첨, 방문예약 후 참여</div>
-<div data-until="2027-01-16T23:59:00+09:00"><b>1월 6·9·13·16일 어린이 마술학교</b>6~10세, 회당 40명. 1666-4250으로 사전예약 필수</div>
-<div><b>방문예약 고객 커피 쿠폰</b>예약 후 모델하우스를 방문하시면 스타벅스 커피 쿠폰 증정. 지급 조건은 전화로 확인</div>
-</div><p class="note" style="margin-top:12px">행사 일정과 경품은 운영 사정에 따라 바뀔 수 있습니다. CG는 실제와 다를 수 있습니다.</p></section>
+<p class="note" style="margin-top:12px">CG는 실제와 다를 수 있습니다.</p></section>
 
 <main>
 <section class="sec" id="ov"><div class="hd"><h2>사업개요</h2><p>아파트 입주자모집공고(2026.10.22)와 오피스텔 분양광고(2026.11.20) 기준입니다.</p></div>
@@ -362,7 +370,7 @@ footer{padding-bottom:calc(104px + env(safe-area-inset-bottom,0px))}}
 <h3>시설 이미지</h3><div class="gal"><figure><img src="assets/facility-fitness.jpg" alt="피트니스클럽" loading="lazy"><figcaption>피트니스클럽</figcaption></figure><figure><img src="assets/facility-golf.jpg" alt="골프클럽, 스크린골프" loading="lazy"><figcaption>골프클럽, 스크린골프</figcaption></figure><figure><img src="assets/facility-gx.jpg" alt="GX룸" loading="lazy"><figcaption>GX룸</figcaption></figure><figure><img src="assets/facility-cafe.jpg" alt="그리너리 카페" loading="lazy"><figcaption>그리너리 카페</figcaption></figure><figure><img src="assets/facility-petlounge.jpg" alt="펫라운지" loading="lazy"><figcaption>펫라운지</figcaption></figure><figure><img src="assets/facility-kitchen.jpg" alt="공유주방" loading="lazy"><figcaption>공유주방</figcaption></figure></div><p class="note">이미지컷과 CG는 이해를 돕기 위한 것으로 실제와 다를 수 있습니다.</p><p class="note">청라 아크원 푸르지오는 아파트와 오피스텔이 함께 조성된 단지로, 일부 부대복리시설은 공동주택과 오피스텔 입주자가 공동으로 운영하고 사용합니다. 시설의 위치와 면적 산정과 관계없이 공동 사용하므로 계약 전 반드시 확인하시기 바랍니다.</p></div></section>
 
 <section class="sec" id="reg"><div class="hd"><h2>방문예약</h2><p>모델하우스는 방문예약 후 관람하실 수 있습니다. 예약 없이 오시면 상담이 어렵습니다. 방문예약은 계약 신청이 아닙니다.</p></div>
-<div><p class="tel">분양상담<b><a href="tel:16664250" style="text-decoration:none">1666-4250</a></b></p>
+<div><p class="gift">방문예약 후 모델하우스를 방문하시면 스타벅스 커피 쿠폰을 드립니다.</p><p class="tel">분양상담<b><a href="tel:16664250" style="text-decoration:none">1666-4250</a></b></p>
 <div class="go"><a href="tel:16664250">전화로 예약하기</a><a href="https://www.xn--oi2b90bg5twzasy72k38fc1ipxj.site/visit">온라인으로 예약하기</a></div>
 <p class="note" style="margin-bottom:20px">온라인 예약은 별도 예약 사이트로 이동하며, 입력하신 정보에는 그 사이트의 개인정보처리방침이 적용됩니다.</p>
 <div class="tb"><table class="kv">
@@ -451,6 +459,4 @@ $('o-cap').textContent=t+' 기본형 평면도. 실제와 다를 수 있음'}
 opt(T,D.map(function(r){return r[0]}).filter(function(x,i,a){return a.indexOf(x)===i}),'');opt(F,fl,'층');F.value='25';
 [T,B,F].forEach(function(e){e.addEventListener('change',draw)});draw();
 })();
-/* 끝난 행사는 자동으로 숨김 (data-until) */
-document.querySelectorAll('[data-until]').forEach(function(e){if(Date.now()>new Date(e.dataset.until))e.hidden=true});
 </script></body></html>
